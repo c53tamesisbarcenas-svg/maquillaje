@@ -1,0 +1,63 @@
+body {
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  background-color: #fff6f8;
+  color: #333;
+}
+
+header {
+  background-color: #ffb6c1;
+  padding: 15px 0;
+  text-align: center;
+  color: white;
+}
+
+nav a {
+  color: white;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.hero {
+  text-align: center;
+  padding: 60px 20px;
+  background-color: #ffe4e9;
+}
+
+.productos {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.galeria {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.producto {
+  background-color: white;
+  border-radius: 15px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  width: 250px;
+  padding: 15px;
+}
+
+.producto img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.tips {
+  background-color: #ffeef2;
+  padding: 40px 20px;
+}
+
+footer {
+  background-color: #ffb6c1;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
